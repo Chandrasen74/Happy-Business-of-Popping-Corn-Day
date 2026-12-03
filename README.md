@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Business-of-Popping-Corn-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Business-of-Popping-Corn-Day
 
+![Demo GIF of Happy-Business-of-Popping-Corn-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Business-of-Popping-Corn-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Business-of-Popping-Corn-Day` is a HTML/CSS/JavaScript project.
