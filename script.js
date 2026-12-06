@@ -238,7 +238,10 @@ Matter.Events.on(engine, "collisionStart", function(event) {
       // Add a popcorn in its place using the exit point variables
       let choice = Math.round(Math.random() * (audio.length - 1));
       audio[choice].currentTime = 0; //reset sound
-      audio[choice].play();
+      const playback = audio[choice].play();
+      if (playback && typeof playback.catch === "function") {
+        playback.catch(function () {});
+      }
       World.add(engine.world, makePopcorn(xPos, yPos));
     }
   });
